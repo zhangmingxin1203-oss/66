@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+
+<meta name="keywords" content="
+fitness game app,
+AI workout app,
+HYROX training plan,
+HYROX workout,
+marathon training program,
+social step challenge,
+gamified fitness challenges,
+AR fitness game,
+augmented reality workout app,
+group fitness app,
+sustainable fitness,
+mental health fitness app,
+step challenge app,
+virtual race app,
+London Marathon training app
+">
+
+<meta name="description" content="
+FitBond is an AI-powered fitness competition platform combining gamified challenges, social accountability, mental wellbeing and sustainability rewards.
+">
+
+<title>FitBond</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#0f0f0f;
+color:white;
+text-align:center;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+background:#111;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+z-index:1000;
+box-sizing:border-box;
+border-bottom:1px solid #222;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#ff2e63;
+}
+
+.nav-links a{
+margin:0 10px;
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
+.nav-links a:hover{
+color:#ff2e63;
+}
+
+/* LANGUAGE */
+
+.language-box select{
+padding:7px;
+border-radius:6px;
+border:none;
+}
+
+/* HERO */
+
+.hero{
+padding:140px 20px 80px;
+background:linear-gradient(to bottom,#0f0f0f,#161616);
+}
+
+.hero h1{
+font-size:56px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+color:#bbbbbb;
+max-width:850px;
+margin:auto;
+line-height:1.7;
+}
+
+/* BUTTONS */
+
+.button{
+margin:10px;
+padding:14px 28px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+transition:0.3s;
+}
+
+.primary{
+background:#ff2e63;
+color:white;
+}
+
+.secondary{
+background:transparent;
+border:1px solid #ff2e63;
+color:#ff2e63;
+}
+
+.button:hover{
+transform:scale(1.05);
+}
+
+/* INPUT */
+
+.input-box{
+margin-top:30px;
+}
+
+input{
+padding:13px;
+width:260px;
+border:none;
+border-radius:8px;
+outline:none;
+}
+
+.success{
+margin-top:10px;
+color:#4caf50;
+}
+
+/* HERO USERS */
+
+.hero-users{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+.hero-user{
+background:#1a1a1a;
+padding:20px;
+margin:10px;
+border-radius:14px;
+width:180px;
+border:1px solid #222;
+}
+
+/* STATS */
+
+.hero-stats{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+.stat-card{
+background:#1a1a1a;
+padding:20px;
+margin:10px;
+width:180px;
+border-radius:14px;
+border:1px solid #222;
+}
+
+/* VS */
+
+.vs-section{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+margin-top:60px;
+}
+
+.player{
+width:220px;
+margin:20px;
+}
+
+.vs{
+font-size:60px;
+color:#ff2e63;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.2);
+}
+}
+
+/* BAR */
+
+.bar{
+background:#333;
+height:12px;
+border-radius:8px;
+margin-top:10px;
+}
+
+.fill-you{
+background:#4caf50;
+width:70%;
+height:12px;
+border-radius:8px;
+}
+
+.fill-opponent{
+background:#ff2e63;
+width:85%;
+height:12px;
+border-radius:8px;
+}
+
+/* HIDDEN */
+
+.hidden{
+display:none;
+margin-top:30px;
+}
+
+.matching{
+color:#ff2e63;
+font-size:18px;
+}
+
+/* SECTION */
+
+.section{
+padding:100px 20px;
+}
+
+.section h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.section p{
+color:#bbbbbb;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+/* GRID */
+
+.grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+/* CARD */
+
+.card{
+background:#1a1a1a;
+padding:25px;
+margin:15px;
+width:320px;
+border-radius:14px;
+border:1px solid #222;
+transition:0.3s;
+text-align:left;
+}
+
+.card:hover{
+transform:translateY(-5px);
+background:#202020;
+}
+
+.card h3{
+color:#ff2e63;
+}
+
+/* TABLE */
+
+table{
+width:90%;
+margin:auto;
+border-collapse:collapse;
+margin-top:40px;
+}
+
+th,td{
+border:1px solid #333;
+padding:15px;
+}
+
+th{
+background:#1a1a1a;
+}
+
+/* FOOTER */
+
+.footer{
+padding:50px;
+background:#111;
+margin-top:80px;
+color:#999;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">FitBond</div>
+
+<div class="nav-links">
+<a href=" ">Features</a >
+<a href="#events">Events</a >
+<a href="#pricing">Pricing</a >
+<a href="#community">Community</a >
+<a href="#mission">Mission</a >
+<a href="#support">Support</a >
+</div>
+
+<div class="language-box">
+
+<select onchange="changeLanguage(this.value)">
+<option value="en">EN</option>
+<option value="zh">中文</option>
+<option value="es">ES</option>
+<option value="fr">FR</option>
+<option value="jp">JP</option>
+<option value="kr">KR</option>
+</select>
+
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1 id="title">
+Get Your Plan.<br>
+Win Through Competition.
+</h1>
+
+<p id="subtitle">
+AI-powered fitness, immersive gamification, social accountability and mental wellbeing in one platform.
+</p >
+
+<!-- CTA -->
+
+<div style="margin-top:30px;">
+
+<button class="button primary">
+📱 Download App
+</button>
+
+<button class="button secondary">
+▶ Watch Demo
+</button>
+
+</div>
+
+<!-- EMAIL -->
+
+<div class="input-box">
+
+<input type="email" id="email" placeholder="Enter your email">
+
+<button class="button primary" onclick="register()">
+Join Now
+</button>
+
+<p id="successMsg" class="success"></p >
+
+</div>
+
+<!-- ORIGINAL BUTTONS -->
+
+<button class="button primary" onclick="showMatch()">
+Find Your Rival
+</button>
+
+<button class="button secondary" onclick="showChallenge()">
+Start a Challenge
+</button>
+
+<!-- HERO USERS -->
+
+<div class="hero-users">
+
+<div class="hero-user">
+<h3>🏃 Runner</h3>
+<p>Marathon Training</p >
+</div>
+
+<div class="hero-user">
+<h3>🏋️ Athlete</h3>
+<p>HYROX Competition</p >
+</div>
+
+<div class="hero-user">
+<h3>🚴 Explorer</h3>
+<p>AR Fitness Quests</p >
+</div>
+
+<div class="hero-user">
+<h3>🧠 Wellness</h3>
+<p>Mental Health & Recovery</p >
+</div>
+
+</div>
+
+<!-- LIVE STATS -->
+
+<div class="hero-stats">
+
+<div class="stat-card">
+<h2>2.4M+</h2>
+<p>Steps Completed Today</p >
+</div>
+
+<div class="stat-card">
+<h2>12K+</h2>
+<p>Trees Planted</p >
+</div>
+
+<div class="stat-card">
+<h2>85K+</h2>
+<p>Challenges Completed</p >
+</div>
+
+<div class="stat-card">
+<h2>1.5K+</h2>
+<p>Global Communities</p >
+</div>
+
+</div>
+
+</div>
+
+<!-- VS SECTION -->
+
+<div class="vs-section">
+
+<!-- YOU -->
+
+<div class="player">
+
+<svg width="120" height="160">
+<circle cx="60" cy="30" r="20" fill="#ffd1a4"/>
+<rect x="40" y="50" width="40" height="50" fill="#4caf50"/>
+<rect x="15" y="60" width="30" height="10" fill="#4caf50"/>
+<rect x="75" y="60" width="30" height="10" fill="#4caf50"/>
+<rect x="45" y="100" width="10" height="40" fill="#999"/>
+<rect x="65" y="100" width="10" height="40" fill="#999"/>
+<circle cx="15" cy="65" r="10" fill="#ff2e63"/>
+<circle cx="105" cy="65" r="10" fill="#ff2e63"/>
+</svg>
+
+<p>You 🔥</p >
+
+<p style="font-size:14px;color:#aaa;">
+⚔️ Monthly Battles: 12
+</p >
+
+<div class="bar">
+<div class="fill-you"></div>
+</div>
+
+</div>
+
+<!-- VS -->
+
+<div class="vs">
+VS
+</div>
+
+<!-- ASEN -->
+
+<div class="player">
+
+<svg width="120" height="160">
+<circle cx="60" cy="30" r="20" fill="#ffd1a4"/>
+<rect x="40" y="50" width="40" height="50" fill="#ff2e63"/>
+<rect x="15" y="60" width="30" height="10" fill="#ff2e63"/>
+<rect x="75" y="60" width="30" height="10" fill="#ff2e63"/>
+<rect x="45" y="100" width="10" height="40" fill="#999"/>
+<rect x="65" y="100" width="10" height="40" fill="#999"/>
+<circle cx="15" cy="65" r="10" fill="#4caf50"/>
+<circle cx="105" cy="65" r="10" fill="#4caf50"/>
+</svg>
+
+<p>Asen 😈</p >
+
+<p style="font-size:14px;color:#aaa;">
+⚔️ Monthly Battles: 18
+</p >
+
+<div class="bar">
+<div class="fill-opponent"></div>
+</div>
+
+</div>
+
+</div>
+
+<!-- MATCH -->
+
+<div id="matchSection" class="hidden">
+
+<p class="matching">
+🔍 Matching you with someone at your level...
+</p >
+
+</div>
+
+<!-- CHALLENGE -->
+
+<div id="challengeSection" class="hidden">
+
+<h2>Choose Your Challenge</h2>
+
+<div class="grid">
+
+<div class="card">🏃 Steps Competition</div>
+
+<div class="card">🔥 HYROX Bootcamp</div>
+
+<div class="card">🚴 Endurance Race</div>
+
+<div class="card">⚖️ Weight Loss Duel</div>
+
+<div class="card">🏋️ Strength Battle</div>
+
+<div class="card">🧠 Wellness Challenge</div>
+
+</div>
+
+<button class="button primary" onclick="showAvatar()">
+Next
+</button>
+
+</div>
+
+<!-- AVATAR -->
+
+<div id="avatarSection" class="hidden">
+
+<h2>Choose Your Fighter</h2>
+
+<div class="grid">
+
+<div class="card">🥊 Boxer</div>
+<div class="card">🏃 Runner</div>
+<div class="card">⚔️ Warrior</div>
+
+</div>
+
+</div>
+
+<!-- HERO IMAGE SHOWCASING DIVERSE USERS -->
+
+<div class="section">
+
+<h2>Create Your Athlete Identity</h2>
+
+<p>
+Hero image showcasing diverse users from different fitness lifestyles, training styles and global communities.
+Choose the character that represents your personal fitness journey.
+</p >
+
+<div class="grid">
+
+<!-- CHARACTER 1 -->
+
+<div class="card" onclick="selectCharacter('Runner Mia')">
+
+<svg width="100%" height="220" viewBox="0 0 200 220">
+
+<circle cx="100" cy="40" r="25" fill="#f5c9a9"/>
+<rect x="75" y="70" width="50" height="65" rx="10" fill="#ff2e63"/>
+
+<rect x="45" y="80" width="30" height="12" rx="5" fill="#ff2e63"/>
+<rect x="125" y="80" width="30" height="12" rx="5" fill="#ff2e63"/>
+
+<rect x="82" y="135" width="12" height="50" fill="#999"/>
+<rect x="106" y="135" width="12" height="50" fill="#999"/>
+
+<circle cx="40" cy="85" r="12" fill="#4caf50"/>
+<circle cx="160" cy="85" r="12" fill="#4caf50"/>
+
+</svg>
+
+<h3>🏃 Runner Mia</h3>
+
+<p>
+A marathon-focused athlete who values endurance, discipline and consistency.
+</p >
+
+</div>
+
+<!-- CHARACTER 2 -->
+
+<div class="card" onclick="selectCharacter('HYROX Alex')">
+
+<svg width="100%" height="220" viewBox="0 0 200 220">
+
+<circle cx="100" cy="40" r="25" fill="#f1c27d"/>
+<rect x="72" y="70" width="56" height="70" rx="10" fill="#4caf50"/>
+
+<rect x="42" y="82" width="30" height="12" rx="5" fill="#4caf50"/>
+<rect x="128" y="82" width="30" height="12" rx="5" fill="#4caf50"/>
+
+<rect x="84" y="140" width="12" height="50" fill="#bbb"/>
+<rect x="104" y="140" width="12" height="50" fill="#bbb"/>
+
+<circle cx="38" cy="88" r="12" fill="#ff2e63"/>
+<circle cx="162" cy="88" r="12" fill="#ff2e63"/>
+
+</svg>
+
+<h3>🏋️ HYROX Alex</h3>
+
+<p>
+A hybrid athlete combining strength, cardio and competitive performance.
+</p >
+
+</div>
+
+<!-- CHARACTER 3 -->
+
+<div class="card" onclick="selectCharacter('Wellness Sara')">
+
+<svg width="100%" height="220" viewBox="0 0 200 220">
+
+<circle cx="100" cy="40" r="25" fill="#f8d5c2"/>
+<rect x="72" y="70" width="56" height="70" rx="10" fill="#8e44ad"/>
+
+<rect x="42" y="82" width="30" height="12" rx="5" fill="#8e44ad"/>
+<rect x="128" y="82" width="30" height="12" rx="5" fill="#8e44ad"/>
+
+<rect x="84" y="140" width="12" height="50" fill="#bbb"/>
+<rect x="104" y="140" width="12" height="50" fill="#bbb"/>
+
+<circle cx="38" cy="88" r="12" fill="#f1c40f"/>
+<circle cx="162" cy="88" r="12" fill="#f1c40f"/>
+
+</svg>
+
+<h3>🧠 Wellness Sara</h3>
+
+<p>
+Focused on mindfulness, recovery, mental wellbeing and balanced routines.
+</p >
+
+</div>
+
+<!-- CHARACTER 4 -->
+
+<div class="card" onclick="selectCharacter('Explorer Leo')">
+
+<svg width="100%" height="220" viewBox="0 0 200 220">
+
+<circle cx="100" cy="40" r="25" fill="#e6b89c"/>
+<rect x="72" y="70" width="56" height="70" rx="10" fill="#3498db"/>
+
+<rect x="42" y="82" width="30" height="12" rx="5" fill="#3498db"/>
+<rect x="128" y="82" width="30" height="12" rx="5" fill="#3498db"/>
+
+<rect x="84" y="140" width="12" height="50" fill="#bbb"/>
+<rect x="104" y="140" width="12" height="50" fill="#bbb"/>
+
+<circle cx="38" cy="88" r="12" fill="#2ecc71"/>
+<circle cx="162" cy="88" r="12" fill="#2ecc71"/>
+
+</svg>
+
+<h3>🚴 Explorer Leo</h3>
+
+<p>
+An outdoor fitness explorer using AR routes, virtual races and adventure quests.
+</p >
+
+</div>
+
+</div>
+
+<div id="selectedCharacter"
+style="
+margin-top:40px;
+font-size:24px;
+color:#ff2e63;
+font-weight:bold;
+">
+</div>
+
+</div>
+
+<!-- FEATURES -->
+
+<div class="section" id="features">
+
+<h2>Features</h2>
+
+<p>
+FitBond combines AI personalisation, immersive gamification, social accountability and holistic wellbeing into one ecosystem.
+</p >
+
+<div class="grid">
+
+<div class="card">
+<h3>🤖 Adaptive Training Engine</h3>
+<p>
+AI-powered plans for running, HYROX, endurance, bodyweight and strength training.
+</p >
+</div>
+
+<div class="card">
+<h3>🎮 Narrative & AR Challenges</h3>
+<p>
+Story-driven quests, AR checkpoints, streaks, badges and interactive adventures.
+</p >
+</div>
+
+<div class="card">
+<h3>🌍 Social Community</h3>
+<p>
+Create clubs, join groups of 1,500+ users and organise real-world meetups.
+</p >
+</div>
+
+<div class="card">
+<h3>🧠 Mental Wellbeing</h3>
+<p>
+Mood check-ins, mindfulness exercises and recovery guidance support mental health.
+</p >
+</div>
+
+<div class="card">
+<h3>🥗 Nutrition Integration</h3>
+<p>
+Track meals and connect with MyFitnessPal for nutrition recommendations.
+</p >
+</div>
+
+<div class="card">
+<h3>🌱 Sustainability Rewards</h3>
+<p>
+Convert points into tree planting and environmental impact initiatives.
+</p >
+</div>
+
+<div class="card">
+<h3>⌚ Wearable Integration</h3>
+<p>
+Supports Apple Health, Fitbit, Garmin and Google Fit.
+</p >
+</div>
+
+<div class="card">
+<h3>📱 Accessibility & Localisation</h3>
+<p>
+Multi-language support, offline mode and inclusive accessibility design.
+</p >
+</div>
+
+</div>
+
+<!-- COMPARISON TABLE -->
+
+<h2 style="margin-top:80px;">
+Comparison vs Competitors
+</h2>
+
+<table>
+
+<tr>
+<th>Feature</th>
+<th>FitBond</th>
+<th>Stridekick</th>
+<th>Fitbod</th>
+</tr>
+
+<tr>
+<td>AI Personalisation</td>
+<td>✅</td>
+<td>❌</td>
+<td>✅</td>
+</tr>
+
+<tr>
+<td>AR Challenges</td>
+<td>✅</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+
+<tr>
+<td>Mental Wellbeing</td>
+<td>✅</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+
+<tr>
+<td>Social Competition</td>
+<td>✅</td>
+<td>✅</td>
+<td>❌</td>
+</tr>
+
+<tr>
+<td>Sustainability Rewards</td>
+<td>✅</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- EVENTS -->
+
+<div class="section" id="events">
+
+<h2>Challenges & Events</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🔥 HYROX Global Challenge</h3>
+<p>Hybrid strength and endurance competition.</p >
+</div>
+
+<div class="card">
+<h3>🏃 Marathon Training Program</h3>
+<p>Adaptive marathon preparation powered by AI.</p >
+</div>
+
+<div class="card">
+<h3>🌳 Park Run Weekend</h3>
+<p>Community running and wellness activities.</p >
+</div>
+
+<div class="card">
+<h3>🗺 AR Virtual Race</h3>
+<p>Interactive map-based exploration challenges.</p >
+</div>
+
+</div>
+
+</div>
+
+<!-- PRICING -->
+
+<div class="section" id="pricing">
+
+<h2>Pricing Plans</h2>
+
+<table>
+
+<tr>
+<th>Plan</th>
+<th>Features</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>Free</td>
+<td>Challenges, community and leaderboards</td>
+<td>£0</td>
+</tr>
+
+<tr>
+<td>Premium</td>
+<td>AI coaching, AR quests and nutrition tracking</td>
+<td>£9.99/month</td>
+</tr>
+
+<tr>
+<td>Student</td>
+<td>Premium features with education discount</td>
+<td>£5.99/month</td>
+</tr>
+
+<tr>
+<td>Corporate</td>
+<td>Wellness dashboards and analytics</td>
+<td>Custom</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- COMMUNITY -->
+
+<div class="section" id="community">
+
+<h2>Community & Blog</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🧠 Mental Health Resources</h3>
+<p>Mindfulness and recovery strategies.</p >
+</div>
+
+<div class="card">
+<h3>🥗 Nutrition Guides</h3>
+<p>Training-focused meal and nutrition articles.</p >
+</div>
+
+<div class="card">
+<h3>🏆 User Stories</h3>
+<p>Transformation journeys from the community.</p >
+</div>
+
+<div class="card">
+<h3>🎙 Podcast & Webinars</h3>
+<p>Live coaching and educational sessions.</p >
+</div>
+
+<div class="card">
+<h3>💬 Community Forums</h3>
+<p>Global discussion and challenge groups.</p >
+</div>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<div class="section" id="mission">
+
+<h2>About & Mission</h2>
+
+<p>
+FitBond supports UN Sustainable Development Goals by promoting health, inclusivity and climate action.
+</p >
+
+<div class="grid">
+
+<div class="card">
+<h3>❤️ Good Health & Wellbeing</h3>
+</div>
+
+<div class="card">
+<h3>🌍 Climate Action</h3>
+</div>
+
+<div class="card">
+<h3>🤝 Reduced Inequalities</h3>
+</div>
+
+<div class="card">
+<h3>👥 Team & Partners</h3>
+<p>
+Partnerships with fitness organisations and wellness communities.
+</p >
+</div>
+
+</div>
+
+</div>
+
+<!-- SUPPORT -->
+
+<div class="section" id="support">
+
+<h2>Support & FAQ</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>❓ How does AI personalisation work?</h3>
+<p>
+Training adapts to your goals, progress and recovery.
+</p >
+</div>
+
+<div class="card">
+<h3>📱 Device Compatibility</h3>
+<p>
+Supports Apple Health, Fitbit, Garmin and Google Fit.
+</p >
+</div>
+
+<div class="card">
+<h3>🔒 Privacy & Security</h3>
+<p>
+All user data is encrypted and securely stored.
+</p >
+</div>
+
+<div class="card">
+<h3>📧 Contact Support</h3>
+<p>
+support@fitbond.com
+</p >
+</div>
+
+</div>
+
+</div>
+
+<!-- SEO SECTION -->
+
+<div class="section">
+
+<h2>Popular Training Topics</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🏃 HYROX Training Plan</h3>
+</div>
+
+<div class="card">
+<h3>🤖 AI Workout App</h3>
+</div>
+
+<div class="card">
+<h3>🎮 Gamified Fitness Challenges</h3>
+</div>
+
+<div class="card">
+<h3>🗺 AR Fitness Game</h3>
+</div>
+
+<div class="card">
+<h3>🌍 Sustainable Fitness</h3>
+</div>
+
+<div class="card">
+<h3>🧠 Mental Health Fitness App</h3>
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+<p>
+© 2026 FitBond — Fitness Through Competition
+</p >
+
+<p>
+AI Training • Gamification • Mental Wellbeing • Sustainability
+</p >
+
+</div>
+
+<script>
+
+function register(){
+
+let email=document.getElementById("email").value;
+let msg=document.getElementById("successMsg");
+
+if(email===""){
+msg.innerHTML="Please enter your email.";
+msg.style.color="red";
+}
+
+else{
+msg.innerHTML="✅ Successfully joined FitBond!";
+msg.style.color="#4caf50";
+}
+
+}
+
+function showMatch(){
+document.getElementById("matchSection").style.display="block";
+}
+
+function showChallenge(){
+document.getElementById("challengeSection").style.display="block";
+}
+
+function showAvatar(){
+document.getElementById("avatarSection").style.display="block";
+}
+
+function changeLanguage(lang){
+
+const text={
+
+en:{
+title:"Get Your Plan.<br>Win Through Competition.",
+subtitle:"AI-powered fitness, immersive gamification, social accountability and mental wellbeing in one platform."
+},
+
+zh:{
+title:"制定你的计划。<br>通过竞争获胜。",
+subtitle:"AI健身、游戏化挑战与心理健康平台。"
+},
+
+es:{
+title:"Obtén tu plan.<br>Gana a través de la competencia.",
+subtitle:"Fitness impulsado por IA y desafíos inmersivos."
+},
+
+fr:{
+title:"Obtenez votre plan.<br>Gagnez grâce à la compétition.",
+subtitle:"Fitness alimenté par l'IA et défis immersifs."
+},
+
+jp:{
+title:"あなたのプランを作ろう。<br>競争で勝利しよう。",
+subtitle:"AIフィットネスと没入型チャレンジ。"
+},
+
+kr:{
+title:"당신의 계획을 시작하세요.<br>경쟁을 통해 승利하세요.",
+subtitle:"AI 기반 피트니스 및 몰입형 챌린지."
+}
+
+};
+
+document.getElementById("title").innerHTML=text[lang].title;
+document.getElementById("subtitle").innerHTML=text[lang].subtitle;
+
+}
+
+</script>
+
+function selectCharacter(name){
+
+document.getElementById("selectedCharacter").innerHTML =
+"🔥 Your Athlete Identity: " + name;
+
+}
+
+</body>
+</html>
